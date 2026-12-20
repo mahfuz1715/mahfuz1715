@@ -1,6 +1,6 @@
 # Hi, I'm Mahfuz Uddin Ahmed
 
-CSE undergraduate with research interests in **Deep Learning, Computer Vision, Explainable AI, and Applied Machine Learning**.
+CSE graduate with research interests in **Deep Learning, Computer Vision, Explainable AI, and Applied Machine Learning**.
 
 My work focuses on building practical AI systems for real-world problems, particularly in agricultural computer vision, medical imaging, object detection, and interpretable deep learning. I am interested in developing models that are not only accurate, but also efficient, explainable, and reliable across different environments.
 
